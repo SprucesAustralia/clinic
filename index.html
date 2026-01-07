@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Proposal | Spruces for Platinum Health Group</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body { 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+            background-color: #fcfdfe; 
+            color: #1e293b;
+            scroll-behavior: smooth;
+        }
+
+        .glass-card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .sidebar-recap {
+            background: white;
+            border-radius: 32px;
+            border: 1px solid #f1f5f9;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.08);
+        }
+
+        .badge-daily {
+            background: #dcfce7;
+            color: #15803d;
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+        }
+
+        .badge-rotating {
+            background: #fef3c7;
+            color: #b45309;
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+        }
+
+        .map-room {
+            border: 1px solid #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 9px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.025em;
+            color: #64748b;
+            padding: 4px;
+            text-align: center;
+        }
+
+        .option-card {
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .option-card.active {
+            border-color: #22c55e;
+            background-color: #f0fdf4;
+        }
+
+        @media (min-width: 1024px) {
+            .sticky-recap {
+                position: sticky;
+                top: 2rem;
+            }
+        }
+    </style>
+</head>
+<body class="antialiased pb-20">
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        
+        <!-- TOP HEADER -->
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-16 gap-6">
+            <div>
+                <h1 class="text-4xl font-extrabold tracking-tight text-slate-900 mb-1">Service Proposal</h1>
+                <p class="text-slate-500 font-medium">Prepared for <span class="text-slate-800">Thomas Sullivan, Platinum Health Group</span></p>
+            </div>
+            <div class="text-left md:text-right">
+                <div class="flex items-center md:justify-end gap-2 text-green-500 font-black text-2xl tracking-tighter mb-1">
+                    <span class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></span> SPRUCES
+                </div>
+                <p class="text-sm font-semibold text-slate-400 uppercase tracking-widest">hi@spruces.co | 0489 937 600</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+            
+            <!-- LEFT COLUMN: CONTENT -->
+            <div class="lg:col-span-8 space-y-12">
+                
+                <!-- BLUEPRINT SECTION -->
+                <div class="glass-card p-8 md:p-10 relative overflow-hidden">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div class="bg-green-500 p-4 rounded-2xl text-white shadow-lg shadow-green-200">
+                            <i class="fas fa-microscope text-2xl"></i>
+                        </div>
+                        <div>
+                            <h2 class="text-3xl font-black italic uppercase tracking-tighter text-slate-800 leading-none">THE HIGHFIELDS STANDARD</h2>
+                            <p class="text-[10px] font-black tracking-[0.2em] text-green-500 uppercase mt-1">VISUAL SERVICE BLUEPRINT</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6 text-slate-600 leading-relaxed max-w-2xl">
+                        <p class="text-lg">
+                            Thomas, we've designed this workflow specifically for <span class="font-bold text-slate-900">Platinum Health Group</span>. Instead of guesswork, our cleaners follow a rigid time-mapped blueprint.
+                        </p>
+                        <p class="text-sm text-slate-400">
+                            Below is a visual breakdown of how we treat your space, ensuring the "attention to detail" issues you had previously become impossible to repeat.
+                        </p>
+                    </div>
+
+                    <div class="mt-10 bg-slate-900 rounded-3xl p-6 md:p-8 flex items-center gap-6 text-white overflow-hidden relative group">
+                        <div class="bg-white/10 p-4 rounded-2xl border border-white/10 group-hover:scale-110 transition-transform">
+                            <i class="fas fa-camera-retro text-2xl text-green-400"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="font-bold text-lg mb-1">Real-time Photo Reporting</h4>
+                            <p class="text-sm text-slate-400">Our cleaner uploads 5+ photos of key areas (waiting room, sterile area, bathrooms) <span class="text-white font-medium">directly to this portal every night</span> before they leave.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CLINICAL MAP SECTION -->
+                <section>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fas fa-map-marked-alt text-green-500 text-xl"></i>
+                        <h3 class="text-xl font-bold text-slate-800">Site Coverage: <span class="text-slate-400 font-medium">360sqm Clinical Map</span></h3>
+                    </div>
+                    
+                    <div class="glass-card p-6 bg-slate-50/50">
+                        <div class="grid grid-cols-6 grid-rows-4 gap-2 h-[400px]">
+                            <div class="map-room bg-green-50 border-green-200 col-span-1 row-span-1 rounded-tl-xl">Consult 1</div>
+                            <div class="map-room bg-green-50 border-green-200 col-span-1 row-span-1">Consult 2</div>
+                            <div class="map-room bg-green-50 border-green-200 col-span-1 row-span-1">Consult 3</div>
+                            <div class="map-room bg-slate-200 border-slate-300 col-span-3 row-span-2 rounded-tr-xl flex-col">
+                                <i class="fas fa-shield-virus text-slate-400 mb-2 text-xl"></i>
+                                Treatment & Sterile
+                            </div>
+                            <div class="map-room bg-blue-50 border-blue-200 col-span-2 row-span-2 text-blue-700">
+                                <div>Waiting Area & Reception<br><span class="text-[8px] opacity-70">4 PHONES DISINFECTED</span></div>
+                            </div>
+                            <div class="map-room bg-slate-100 col-span-1 row-span-1">Staff Room</div>
+                            <div class="map-room bg-slate-900 text-white border-slate-700 col-span-1 row-span-1">MAIN ENTRY / EXIT</div>
+                            <div class="map-room bg-orange-50 border-orange-200 text-orange-700 col-span-2 row-span-1">Toilets</div>
+                            <div class="map-room bg-slate-50 border-slate-200 col-span-3 row-span-1 rounded-br-xl">Offices</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- SCHEDULE SECTION -->
+                <section>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fas fa-calendar-check text-green-500 text-xl"></i>
+                        <h3 class="text-xl font-bold text-slate-800">The Cleaning Schedule</h3>
+                    </div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+                        <div class="glass-card p-5">
+                            <p class="text-[10px] font-black uppercase text-slate-400 mb-4 border-b pb-2">Monday</p>
+                            <div class="space-y-3">
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Clinical Clean</div>
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Waste Mgmt</div>
+                            </div>
+                        </div>
+                        <div class="glass-card p-5">
+                            <p class="text-[10px] font-black uppercase text-slate-400 mb-4 border-b pb-2">Tuesday</p>
+                            <div class="space-y-3">
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Clinical Clean</div>
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Waste Mgmt</div>
+                            </div>
+                        </div>
+                        <div class="glass-card p-5">
+                            <p class="text-[10px] font-black uppercase text-slate-400 mb-4 border-b pb-2">Wednesday</p>
+                            <div class="space-y-3">
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Clinical Clean</div>
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Waste Mgmt</div>
+                            </div>
+                        </div>
+                        <div class="glass-card p-5">
+                            <p class="text-[10px] font-black uppercase text-slate-400 mb-4 border-b pb-2">Thursday</p>
+                            <div class="space-y-3">
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Clinical Clean</div>
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Waste Mgmt</div>
+                            </div>
+                        </div>
+                        <div class="glass-card p-5 border-green-200 bg-green-50/20">
+                            <p class="text-[10px] font-black uppercase text-green-600 mb-4 border-b border-green-200 pb-2">Friday</p>
+                            <div class="space-y-3">
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-green-500"></span> Clinical Clean</div>
+                                <div class="text-[10px] font-bold flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Waste Mgmt</div>
+                                <div class="text-[10px] font-bold flex items-center gap-2 text-purple-600"><span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> Deep Polish</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- WORKFLOW TABLE SECTION (RESTORED) -->
+                <section id="workflow-section">
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fas fa-clock text-green-500 text-xl"></i>
+                        <h3 class="text-xl font-bold text-slate-800">Clinical Workflow <span id="workflow-hours-label" class="text-slate-400 font-medium">(Daily 4hr Scope)</span></h3>
+                    </div>
+                    <div class="glass-card overflow-hidden">
+                        <table class="w-full text-left border-collapse">
+                            <thead>
+                                <tr class="bg-slate-50 border-b border-slate-100">
+                                    <th class="p-6 text-[10px] font-black text-slate-400 uppercase tracking-widest">Time</th>
+                                    <th class="p-6 text-[10px] font-black text-slate-400 uppercase tracking-widest">Core Task</th>
+                                    <th class="p-6 text-[10px] font-black text-slate-400 uppercase tracking-widest">Detail Level</th>
+                                </tr>
+                            </thead>
+                            <tbody id="workflow-body" class="divide-y divide-slate-100 text-sm">
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900">18:00</td>
+                                    <td class="p-6 font-bold text-slate-700">Site Entry & Alarm Disarm</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Secure entry and log in to Spruces Portal.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900">18:15</td>
+                                    <td class="p-6 font-bold text-slate-700">Clinical Waste & Sharps</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Empty all medical bins using bio-hazard protocols.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900">18:45</td>
+                                    <td class="p-6 font-bold text-slate-700">Consult Rooms (1-9)</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">High-level surface sterilization, chair wipe-downs.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900">19:30</td>
+                                    <td class="p-6 font-bold text-slate-700">Reception & Waiting Area</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Disinfecting 4x phones, desks, and all waiting chairs.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900">20:15</td>
+                                    <td class="p-6 font-bold text-slate-700">Toilets (Staff & Patient)</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Full vertical sterilization and floor scrubbing.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                                <!-- PREMIUM ONLY ROW -->
+                                <tr class="premium-row bg-green-50/20">
+                                    <td class="p-6 font-extrabold text-green-600">21:00</td>
+                                    <td class="p-6 font-bold text-slate-700">Detail Rotation</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Weeks 1-2: Trims & Skirting | Weeks 3-4: High Dusting.</p>
+                                        <span class="badge-rotating">ROTATING</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900" id="mop-time-slot">21:45</td>
+                                    <td class="p-6 font-bold text-slate-700">Final Vacuum & Mop</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Hospital grade HEPA vacuuming and steam mopping.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-6 font-extrabold text-slate-900" id="exit-time-slot">22:00</td>
+                                    <td class="p-6 font-bold text-slate-700">Secure Site & Photo Upload</td>
+                                    <td class="p-6">
+                                        <p class="text-xs text-slate-500 mb-1">Upload 5 key area photos to Thomas via portal.</p>
+                                        <span class="badge-daily">DAILY</span>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- INTENSITY & ADD ONS -->
+                <section>
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fas fa-toggle-on text-green-500 text-xl"></i>
+                        <h3 class="text-xl font-bold text-slate-800">Customize Intensity & Add-Ons</h3>
+                    </div>
+                    
+                    <!-- OPTION CARDS -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                        <!-- Option 1: Budget -->
+                        <div id="option-budget" onclick="selectOption('budget')" class="option-card glass-card p-8 border-2 border-transparent relative">
+                            <div id="check-budget" class="hidden absolute top-4 right-4 bg-green-500 text-white p-1 rounded-full text-[8px] w-5 h-5 flex items-center justify-center">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <h4 class="font-extrabold text-slate-900 mb-2 uppercase tracking-tight">Budget Option</h4>
+                            <p class="text-sm text-slate-400 mb-8">Core medical cleaning focusing on essential hygiene and surfaces.</p>
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-4xl font-black text-slate-900">3h</span>
+                                <span class="text-sm font-bold text-slate-400">/ Daily</span>
+                            </div>
+                        </div>
+                        <!-- Option 2: Premium -->
+                        <div id="option-premium" onclick="selectOption('premium')" class="option-card glass-card p-8 border-2 border-green-500 bg-green-50/10 relative active">
+                            <div id="check-premium" class="absolute top-4 right-4 bg-green-500 text-white p-1 rounded-full text-[8px] w-5 h-5 flex items-center justify-center">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <h4 class="font-extrabold text-slate-900 mb-2 uppercase tracking-tight">Premium Option</h4>
+                            <p class="text-sm text-slate-400 mb-8">Enhanced detail-oriented cleaning including high-level dusting, trims, and sterilization.</p>
+                            <div class="flex items-baseline gap-1">
+                                <span class="text-4xl font-black text-slate-900">4h</span>
+                                <span class="text-sm font-bold text-slate-400">/ Daily</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ADD ON LIST (RESTORED) -->
+                    <div class="glass-card p-8 space-y-8 divide-y divide-slate-100">
+                        <div class="flex flex-col md:flex-row justify-between md:items-center gap-4">
+                            <div>
+                                <h5 class="font-bold text-slate-900">Initial Site Reset (Deep Clean)</h5>
+                                <p class="text-sm text-slate-400">A one-off industrial deep clean to eliminate existing dust buildup and "reset" the facility standard.</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-black text-slate-900">+$ 580</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col md:flex-row justify-between md:items-center gap-4 pt-8">
+                            <div>
+                                <h5 class="font-bold text-slate-900">Internal Glass & Partition Polishing</h5>
+                                <p class="text-sm text-slate-400">Monthly specialized cleaning of all internal glass partitions and medical suite windows.</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-black text-slate-900">+$ 120</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col md:flex-row justify-between md:items-center gap-4 pt-8">
+                            <div>
+                                <h5 class="font-bold text-slate-900">External Waste Management</h5>
+                                <p class="text-sm text-slate-400">Management of external large bins and surrounding enclosure cleanliness.</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-lg font-black text-slate-900">+$ 45</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col md:flex-row justify-between md:items-center gap-4 pt-8">
+                            <div>
+                                <h5 class="font-bold text-slate-900">Inventory Management</h5>
+                                <p class="text-sm text-slate-400">We track and manage your hand soaps and liners (supply costs invoiced separately).</p>
+                            </div>
+                            <div class="text-right">
+                                <span class="badge-daily text-xs">INCLUDED</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GUARANTEE -->
+                <section class="bg-slate-900 rounded-[40px] p-10 md:p-14 text-white flex flex-col md:flex-row items-center gap-10 relative overflow-hidden">
+                    <div class="relative z-10">
+                        <h2 class="text-3xl font-extrabold mb-4">"Cleaned or Free" Guarantee</h2>
+                        <p class="text-slate-400 leading-relaxed text-lg max-w-xl">
+                            As we discussed, if a shift is not completed to the checklist standard, <span class="text-white font-bold italic">you don't pay for that day.</span> This accountability ensures the premium quality stays consistent long-term.
+                        </p>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- RIGHT COLUMN: SIDEBAR RECAP -->
+            <div class="lg:col-span-4">
+                <div class="sticky-recap space-y-6">
+                    
+                    <div class="sidebar-recap p-8 md:p-10">
+                        <div class="flex items-center gap-2 mb-10">
+                            <i class="fas fa-file-invoice-dollar text-slate-300"></i>
+                            <span class="text-[10px] font-black uppercase tracking-[0.2em] text-slate-400">Investment Recap</span>
+                        </div>
+
+                        <div class="mb-10">
+                            <p class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Weekly Service Total</p>
+                            <div class="flex items-start">
+                                <span class="text-2xl font-black text-slate-900 mt-2">$</span>
+                                <span id="weekly-total" class="text-6xl font-black text-slate-900 tracking-tighter">1,290.00</span>
+                            </div>
+                            <p id="hourly-rate-label" class="text-[10px] text-slate-400 font-bold uppercase mt-2 tracking-widest italic">Calculated at $64.5/hr + GST</p>
+                        </div>
+
+                        <div class="bg-slate-50 border border-slate-100 rounded-3xl p-6 mb-10">
+                            <p class="text-[10px] font-black uppercase text-slate-400 mb-1 tracking-widest">Implementation Fee</p>
+                            <p class="text-2xl font-black text-slate-800">$580</p>
+                            <p class="text-[10px] text-slate-400 font-medium">Initial Industrial site reset</p>
+                        </div>
+
+                        <div class="space-y-4 mb-10">
+                            <div class="flex justify-between items-center text-xs font-bold border-b border-slate-50 pb-3">
+                                <span class="text-slate-400 uppercase tracking-widest">Total Hours / Week</span>
+                                <span id="total-hours-display" class="text-slate-900 font-black">20 HRS</span>
+                            </div>
+                            <div class="flex justify-between items-center text-xs font-bold border-b border-slate-50 pb-3">
+                                <span class="text-slate-400 uppercase tracking-widest">Staff Commitment</span>
+                                <span class="text-slate-900">DEDICATED TEAM</span>
+                            </div>
+                        </div>
+
+                        <button onclick="handleEmailConfirm()" class="w-full bg-green-500 hover:bg-green-600 active:scale-95 transition-all text-white py-5 rounded-2xl font-extrabold text-lg shadow-xl shadow-green-200 flex items-center justify-center gap-3">
+                            Confirm & Get Started <i class="fas fa-arrow-right text-sm"></i>
+                        </button>
+                    </div>
+
+                    <div class="glass-card flex items-center gap-5 p-6 border-green-100 bg-green-50/20">
+                        <div class="w-14 h-14 bg-slate-200 rounded-full flex-shrink-0 overflow-hidden border-2 border-white">
+                            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Tracy&backgroundColor=b6e3f4" alt="Tracy Bulmer">
+                        </div>
+                        <div>
+                            <p class="font-extrabold text-slate-900 leading-tight">Tracy Bulmer</p>
+                            <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Spruces Specialist • 0489 937 600</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        let currentOption = 'premium';
+
+        function selectOption(option) {
+            currentOption = option;
+            const budgetCard = document.getElementById('option-budget');
+            const premiumCard = document.getElementById('option-premium');
+            const checkBudget = document.getElementById('check-budget');
+            const checkPremium = document.getElementById('check-premium');
+            const mopTime = document.getElementById('mop-time-slot');
+            const exitTime = document.getElementById('exit-time-slot');
+
+            if(option === 'budget') {
+                budgetCard.classList.add('active', 'border-green-500', 'bg-green-50/10');
+                premiumCard.classList.remove('active', 'border-green-500', 'bg-green-50/10');
+                checkBudget.classList.remove('hidden');
+                checkPremium.classList.add('hidden');
+                updateData(975, 15, 3);
+                
+                // Adjust timings for 3 hour shift (ends 21:00)
+                mopTime.innerText = "20:45";
+                exitTime.innerText = "21:00";
+                toggleWorkflowRows(false);
+            } else {
+                premiumCard.classList.add('active', 'border-green-500', 'bg-green-50/10');
+                budgetCard.classList.remove('active', 'border-green-500', 'bg-green-50/10');
+                checkPremium.classList.remove('hidden');
+                checkBudget.classList.add('hidden');
+                updateData(1290, 20, 4);
+                
+                // Restore timings for 4 hour shift (ends 22:00)
+                mopTime.innerText = "21:45";
+                exitTime.innerText = "22:00";
+                toggleWorkflowRows(true);
+            }
+        }
+
+        function updateData(total, hours, dailyHrs) {
+            document.getElementById('weekly-total').innerText = total.toLocaleString('en-US', {minimumFractionDigits: 2});
+            document.getElementById('total-hours-display').innerText = `${hours} HRS`;
+            document.getElementById('workflow-hours-label').innerText = `(Daily ${dailyHrs}hr Scope)`;
+            const rate = (total / hours).toFixed(1);
+            document.getElementById('hourly-rate-label').innerText = `Calculated at $${rate}/hr + GST`;
+        }
+
+        function toggleWorkflowRows(show) {
+            const rows = document.querySelectorAll('.premium-row');
+            rows.forEach(row => {
+                row.style.display = show ? 'table-row' : 'none';
+            });
+        }
+
+        function handleEmailConfirm() {
+            const subject = encodeURIComponent(`Acceptance: Service Proposal for Platinum Health Group`);
+            const body = encodeURIComponent(
+                `Hi Tracy,\n\nI am writing to formally accept the service proposal for Platinum Health Group.\n\n` +
+                `Selected Plan: ${currentOption.toUpperCase()} OPTION\n` +
+                `Weekly Investment: $${document.getElementById('weekly-total').innerText}\n` +
+                `Initial Reset Fee: $580.00\n\n` +
+                `Scope accepted: Daily clinical basics (Toilets, Kitchen, HEPA Vac, Mop) plus specific plan inclusions.\n\n` +
+                `Please let us know the next steps.\n\n` +
+                `Best regards,\nThomas Sullivan`
+            );
+            window.location.href = `mailto:hi@spruces.co?subject=${subject}&body=${body}`;
+        }
+
+        // Initialize display
+        window.onload = () => { selectOption('premium'); };
+    </script>
+
+</body>
+</html>
